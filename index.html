@@ -1,41 +1,68 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#00a58f">
-<meta name="description" content="Top Buggy Maragogi — viva passeios e experiências inesquecíveis em Maragogi.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#011245">
 <title>Top Buggy Maragogi</title>
 <style>
-:root{--teal:#00a58f;--yellow:#ffdc62;--ink:#10191b}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:linear-gradient(160deg,#00a58f,#078d7f 62%,#067b70);color:var(--ink);font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center;padding:26px 16px 34px}
-main{width:min(100%,440px);text-align:center}
-.brand{width:min(76%,270px);height:auto;max-height:220px;object-fit:contain;border-radius:18px;display:block;margin:0 auto 20px;filter:drop-shadow(0 14px 22px #003f3740)}
-h1{font-size:clamp(27px,7vw,35px);line-height:1.08;margin:0;color:#071719;font-weight:900;letter-spacing:-1px}
-.subtitle{margin:10px 0 24px;color:#073c38;font-size:15px;line-height:1.45}
-.links{display:grid;gap:12px}
-.link{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink);background:var(--yellow);border:2px solid #111b1b;border-radius:16px;padding:15px 17px;font-size:16px;font-weight:800;box-shadow:0 5px 0 #092b29;transition:transform .15s,box-shadow .15s}
-.link:active{transform:translateY(3px);box-shadow:0 2px 0 #092b29}
-.ico{width:36px;height:36px;border-radius:11px;background:#10191b;color:var(--yellow);display:grid;place-items:center;flex:none;font-size:20px}
-.link span:last-child{flex:1;text-align:left}
-.hint{display:block;font-size:11px;font-weight:500;opacity:.72;margin-top:3px}
-.pix{margin-top:4px}.pix button{width:100%;font:inherit;cursor:pointer}
-.pix button:focus-visible,.link:focus-visible{outline:3px solid white;outline-offset:4px}
-footer{color:#073c38;font-size:12px;margin-top:25px;font-weight:600}
-@media(min-width:520px){body{padding-top:38px}.brand{width:250px}}
+body{
+ margin:0;min-height:100vh;padding:24px 18px;
+ background:radial-gradient(ellipse at top,#073477,#011245 70%);
+ font-family:Arial,sans-serif;
+ display:flex;align-items:center;justify-content:center;
+}
+main{width:100%;max-width:360px;display:flex;flex-direction:column;gap:16px}
+a,button{
+ width:100%;min-height:62px;border:2px solid #00bdf2;
+ border-radius:15px;background:#ffdc00;color:#011245;
+ text-decoration:none;font-size:17px;font-weight:800;
+ display:flex;align-items:center;justify-content:center;
+ gap:12px;cursor:pointer;box-shadow:0 4px 0 #0008;
+}
+a:active,button:active{transform:translateY(2px)}
+.icon{font-size:23px}
 </style>
 </head>
-<body><main>
-<img class="brand" src="logo-top-buggy.jpg" alt="Logo Top Buggy Maragogi">
-<h1>TOP BUGGY MARAGOGI</h1>
-<p class="subtitle">Descubra Maragogi com aventura, paisagens incríveis e momentos inesquecíveis!</p>
-<section class="links" aria-label="Canais oficiais">
-<a class="link" href="https://wa.me/558293250466?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20passeios%20de%20buggy%20em%20Maragogi." target="_blank" rel="noopener"><span class="ico">☏</span><span>Falar pelo WhatsApp<small class="hint">Consulte passeios e horários</small></span></a>
-<a class="link" href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2" target="_blank" rel="noopener"><span class="ico">◎</span><span>Instagram<small class="hint">@topbuggymaragogi</small></span></a>
-<a class="link" href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2" target="_blank" rel="noopener"><span class="ico">★</span><span>Avaliar no Google<small class="hint">Sua opinião é muito importante</small></span></a>
-<div class="pix"><button class="link" type="button" id="pix"><span class="ico">◇</span><span>Copiar chave Pix<small class="hint">82993250466 · toque para copiar</small></span></button></div>
-</section><footer>TOP BUGGY MARAGOGI · VIVA ESSA AVENTURA</footer></main>
+<body>
+<main>
+<a href="https://wa.me/558293250466" target="_blank" rel="noopener">
+<span class="icon">☏</span> WhatsApp
+</a>
+
+<a href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2" target="_blank" rel="noopener">
+<span class="icon">◎</span> Instagram
+</a>
+
+<button id="pix">
+<span class="icon">◇</span> Copiar chave Pix
+</button>
+
+<a href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2" target="_blank" rel="noopener">
+<span class="icon">★</span> Avaliação do Google
+</a>
+</main>
+
 <script>
-document.getElementById('pix').addEventListener('click',async()=>{const key='82993250466';try{await navigator.clipboard.writeText(key)}catch(e){const t=document.createElement('textarea');t.value=key;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}document.querySelector('#pix .hint').textContent='Chave Pix copiada!'});
-</script></body></html>
+document.getElementById('pix').addEventListener('click',async()=>{
+ const key='82993250466';
+ try{
+  await navigator.clipboard.writeText(key);
+ }catch(e){
+  const t=document.createElement('textarea');
+  t.value=key;
+  document.body.appendChild(t);
+  t.select();
+  document.execCommand('copy');
+  t.remove();
+ }
+ document.getElementById('pix').textContent='✓ Pix copiado!';
+ setTimeout(()=>{
+  document.getElementById('pix').innerHTML='<span class="icon">◇</span> Copiar chave Pix';
+ },2200);
+});
+</script>
+</body>
+</html>
