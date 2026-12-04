@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -8,7 +9,9 @@
 <title>Top Buggy Maragogi</title>
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -23,7 +26,7 @@ body {
 
 main {
   width: 100%;
-  max-width: 360px;
+  max-width: 390px;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -34,40 +37,70 @@ main {
   height: auto;
   object-fit: contain;
   align-self: center;
-  margin: 0 auto 8px;
+  margin: 0 auto 2px;
   filter: drop-shadow(0 6px 12px #00194d88);
 }
 
-a, button {
+.intro {
+  text-align: center;
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.intro h1 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  font-weight: 900;
+  color: #ffdf00;
+}
+
+.intro p {
+  font-size: 16px;
+  line-height: 1.45;
+  margin: 0;
+  color: #eaf3ff;
+}
+
+.action {
   width: 100%;
-  min-height: 62px;
+  min-height: 88px;
+  padding: 13px 16px;
   border: 2px solid #ffea00;
-  border-radius: 15px;
+  border-radius: 18px;
   background: #ffdc00;
   color: #032b83;
   text-decoration: none;
-  font-size: 17px;
-  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #03205e;
+  text-align: left;
+  font-family: inherit;
+}
+
+.action:active {
+  transform: translateY(2px);
+  box-shadow: 0 3px 0 #03205e;
+}
+
+.icon-box {
+  width: 62px;
+  height: 62px;
+  border-radius: 17px;
+  background: #032b3b;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  cursor: pointer;
-  box-shadow: 0 4px 0 #03205e;
-}
-
-a:active, button:active {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0 #03205e;
+  flex: none;
 }
 
 .icon {
-  width: 27px;
-  height: 27px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
+  width: 39px;
+  height: 39px;
+  display: block;
 }
 
 .icon svg {
@@ -76,7 +109,44 @@ a:active, button:active {
   display: block;
 }
 
-a:focus-visible, button:focus-visible {
+.copy-symbol {
+  width: 39px;
+  height: 39px;
+}
+
+.action-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.action-title {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #032b3b;
+}
+
+.action-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #374b43;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  color: #d9ecff;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 8px;
+  letter-spacing: .3px;
+}
+
+a:focus-visible,
+button:focus-visible {
   outline: 3px solid white;
   outline-offset: 4px;
 }
@@ -86,23 +156,45 @@ a:focus-visible, button:focus-visible {
 <body>
 <main>
 
+<!-- LOGO -->
 <img class="logo" src="Logo.png" alt="Top Buggy Maragogi">
 
+<!-- FRASE PRINCIPAL -->
+<header class="intro">
+  <h1>Vai arriscar ou vai de Top Buggy?</h1>
+  <p>Explore as belezas de Maragogi e aproveite cada momento desse paraíso.</p>
+</header>
+
 <!-- WHATSAPP -->
-<a href="https://wa.me/558293250466"
-target="_blank" rel="noopener">
+<a class="action"
+href="https://wa.me/558293250466"
+target="_blank"
+rel="noopener">
+
+<span class="icon-box">
 <span class="icon">
 <svg viewBox="0 0 32 32">
-<path fill="#25D366" d="M16 2.5A13.3 13.3 0 0 0 4.6 22.7L3 29l6.5-1.7A13.3 13.3 0 1 0 16 2.5Z"/>
-<path fill="#fff" d="M23.4 19.3c-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.8-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.1 6.5 5.7.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
+<path fill="#25D366"
+d="M16 2.5A13.3 13.3 0 0 0 4.6 22.7L3 29l6.5-1.7A13.3 13.3 0 1 0 16 2.5Z"/>
+<path fill="#fff"
+d="M23.4 19.3c-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.8-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.1 6.5 5.7.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5Z"/>
 </svg>
 </span>
-WhatsApp
+</span>
+
+<span class="action-copy">
+<span class="action-title">Falar pelo WhatsApp</span>
+<span class="action-subtitle">Tire dúvidas e consulte passeios</span>
+</span>
 </a>
 
 <!-- INSTAGRAM -->
-<a href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2"
-target="_blank" rel="noopener">
+<a class="action"
+href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2"
+target="_blank"
+rel="noopener">
+
+<span class="icon-box">
 <span class="icon">
 <svg viewBox="0 0 32 32">
 <defs>
@@ -113,38 +205,72 @@ target="_blank" rel="noopener">
 <stop offset="1" stop-color="#4f5bd5"/>
 </linearGradient>
 </defs>
-<rect x="3" y="3" width="26" height="26" rx="8" fill="url(#ig)"/>
-<rect x="8" y="8" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2.4"/>
-<circle cx="16" cy="16" r="4" fill="none" stroke="#fff" stroke-width="2.4"/>
+<rect x="3" y="3" width="26" height="26"
+rx="8" fill="url(#ig)"/>
+<rect x="8" y="8" width="16" height="16"
+rx="5" fill="none" stroke="#fff" stroke-width="2.4"/>
+<circle cx="16" cy="16" r="4"
+fill="none" stroke="#fff" stroke-width="2.4"/>
 <circle cx="22" cy="10" r="1.5" fill="#fff"/>
 </svg>
 </span>
-Instagram
+</span>
+
+<span class="action-copy">
+<span class="action-title">Instagram</span>
+<span class="action-subtitle">@topbuggymaragogi</span>
+</span>
+</a>
+
+<!-- GOOGLE -->
+<a class="action"
+href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2"
+target="_blank"
+rel="noopener">
+
+<span class="icon-box">
+<span class="icon">
+<svg viewBox="0 0 48 48">
+<path fill="#4285F4"
+d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.8 6.1-15Z"/>
+<path fill="#34A853"
+d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44Z"/>
+<path fill="#FBBC05"
+d="M12.6 27.6a12 12 0 0 1 0-7.2v-5.3H5.8a20 20 0 0 0 0 17.8l6.8-5.3Z"/>
+<path fill="#EA4335"
+d="M24 12c3 0 5.7 1 7.8 3.1l5.9-5.9C34.1 5.8 29.5 4 24 4A20 20 0 0 0 5.8 15.1l6.8 5.3C14.2 15.6 18.7 12 24 12Z"/>
+</svg>
+</span>
+</span>
+
+<span class="action-copy">
+<span class="action-title">Avaliar no Google</span>
+<span class="action-subtitle">Sua opinião é muito importante</span>
+</span>
 </a>
 
 <!-- PIX -->
-<button id="pix" type="button">
-<span class="icon">
-<svg viewBox="0 0 32 32">
-<path fill="#16A765" d="m11.2 3.5 4.8 4.8 4.8-4.8a4.1 4.1 0 0 1 5.8 5.8l-4.8 4.8 4.8 4.8a4.1 4.1 0 0 1-5.8 5.8L16 19.9l-4.8 4.8a4.1 4.1 0 0 1-5.8-5.8l4.8-4.8-4.8-4.8a4.1 4.1 0 0 1 5.8-5.8Zm4.8 8.1-4.4 4.4 4.4 4.4 4.4-4.4-4.4-4.4Z"/>
+<button class="action" id="pix" type="button">
+
+<span class="icon-box">
+<svg class="copy-symbol" viewBox="0 0 32 32">
+<path fill="#25C9B8"
+d="m11.2 3.5 4.8 4.8 4.8-4.8a4.1 4.1 0 0 1 5.8 5.8l-4.8 4.8 4.8 4.8a4.1 4.1 0 0 1-5.8 5.8L16 19.9l-4.8 4.8a4.1 4.1 0 0 1-5.8-5.8l4.8-4.8-4.8-4.8a4.1 4.1 0 0 1 5.8-5.8Zm4.8 8.1-4.4 4.4 4.4 4.4 4.4-4.4-4.4-4.4Z"/>
 </svg>
 </span>
-Copiar chave Pix
+
+<span class="action-copy">
+<span class="action-title">Copiar chave Pix</span>
+<span class="action-subtitle" id="pix-caption">
+82993250466 · toque para copiar
+</span>
+</span>
+
 </button>
 
-<!-- GOOGLE -->
-<a href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2"
-target="_blank" rel="noopener">
-<span class="icon">
-<svg viewBox="0 0 48 48">
-<path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.8 6.1-15Z"/>
-<path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44Z"/>
-<path fill="#FBBC05" d="M12.6 27.6a12 12 0 0 1 0-7.2v-5.3H5.8a20 20 0 0 0 0 17.8l6.8-5.3Z"/>
-<path fill="#EA4335" d="M24 12c3 0 5.7 1 7.8 3.1l5.9-5.9C34.1 5.8 29.5 4 24 4A20 20 0 0 0 5.8 15.1l6.8 5.3C14.2 15.6 18.7 12 24 12Z"/>
-</svg>
-</span>
-Avaliação do Google
-</a>
+<footer>
+TOP BUGGY MARAGOGI · VIVA ESSA EXPERIÊNCIA
+</footer>
 
 </main>
 
@@ -163,18 +289,13 @@ document.getElementById('pix').addEventListener('click', async () => {
     t.remove();
   }
 
-  const button = document.getElementById('pix');
-  button.textContent = '✓ Pix copiado!';
+  document.getElementById('pix-caption').textContent =
+    'Chave Pix copiada com sucesso!';
 
   setTimeout(() => {
-    button.innerHTML = `
-      <span class="icon">
-        <svg viewBox="0 0 32 32">
-          <path fill="#16A765" d="m11.2 3.5 4.8 4.8 4.8-4.8a4.1 4.1 0 0 1 5.8 5.8l-4.8 4.8 4.8 4.8a4.1 4.1 0 0 1-5.8 5.8L16 19.9l-4.8 4.8a4.1 4.1 0 0 1-5.8-5.8l4.8-4.8-4.8-4.8a4.1 4.1 0 0 1 5.8-5.8Zm4.8 8.1-4.4 4.4 4.4 4.4 4.4-4.4-4.4-4.4Z"/>
-        </svg>
-      </span>
-      Copiar chave Pix`;
-  }, 2200);
+    document.getElementById('pix-caption').textContent =
+      '82993250466 · toque para copiar';
+  }, 2500);
 });
 </script>
 
