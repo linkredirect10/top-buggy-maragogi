@@ -4,65 +4,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#011245">
+<meta name="theme-color" content="#0759d6">
 <title>Top Buggy Maragogi</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;min-height:100vh;padding:24px 18px;
- background:radial-gradient(ellipse at top,#073477,#011245 70%);
- font-family:Arial,sans-serif;
- display:flex;align-items:center;justify-content:center;
+* {
+  box-sizing: border-box;
 }
-main{width:100%;max-width:360px;display:flex;flex-direction:column;gap:16px}
-a,button{
- width:100%;min-height:62px;border:2px solid #00bdf2;
- border-radius:15px;background:#ffdc00;color:#011245;
- text-decoration:none;font-size:17px;font-weight:800;
- display:flex;align-items:center;justify-content:center;
- gap:12px;cursor:pointer;box-shadow:0 4px 0 #0008;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 18px;
+  background: linear-gradient(145deg, #087cf0, #0759d6 48%, #032b83);
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-a:active,button:active{transform:translateY(2px)}
-.icon{font-size:23px}
+
+main {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+a, button {
+  width: 100%;
+  min-height: 62px;
+  border: 2px solid #ffea00;
+  border-radius: 15px;
+  background: #ffdc00;
+  color: #032b83;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #03205e;
+}
+
+a:active, button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #03205e;
+}
+
+.icon {
+  font-size: 23px;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
 </style>
 </head>
+
 <body>
 <main>
-<a href="https://wa.me/558293250466" target="_blank" rel="noopener">
-<span class="icon">☏</span> WhatsApp
+
+<a href="https://wa.me/558293250466"
+target="_blank" rel="noopener">
+<span class="icon">☏</span>
+WhatsApp
 </a>
 
-<a href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2" target="_blank" rel="noopener">
-<span class="icon">◎</span> Instagram
+<a href="https://www.instagram.com/topbuggymaragogi?hvrq=ZmQ3NHN3MWJqbXl2"
+target="_blank" rel="noopener">
+<span class="icon">◎</span>
+Instagram
 </a>
 
-<button id="pix">
-<span class="icon">◇</span> Copiar chave Pix
+<button id="pix" type="button">
+<span class="icon">◇</span>
+Copiar chave Pix
 </button>
 
-<a href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2" target="_blank" rel="noopener">
-<span class="icon">★</span> Avaliação do Google
+<a href="https://search.google.com/local/writereview?placeid=ChIJ6fjf4On1AAcRQxfxJQWq8V4&source=g.page.m.ia._&laa=nmx-review-solicitation-ia2"
+target="_blank" rel="noopener">
+<span class="icon">★</span>
+Avaliação do Google
 </a>
+
 </main>
 
 <script>
-document.getElementById('pix').addEventListener('click',async()=>{
- const key='82993250466';
- try{
-  await navigator.clipboard.writeText(key);
- }catch(e){
-  const t=document.createElement('textarea');
-  t.value=key;
-  document.body.appendChild(t);
-  t.select();
-  document.execCommand('copy');
-  t.remove();
- }
- document.getElementById('pix').textContent='✓ Pix copiado!';
- setTimeout(()=>{
-  document.getElementById('pix').innerHTML='<span class="icon">◇</span> Copiar chave Pix';
- },2200);
+document.getElementById('pix').addEventListener('click', async () => {
+  const key = '82993250466';
+
+  try {
+    await navigator.clipboard.writeText(key);
+  } catch (e) {
+    const t = document.createElement('textarea');
+    t.value = key;
+    document.body.appendChild(t);
+    t.select();
+    document.execCommand('copy');
+    t.remove();
+  }
+
+  document.getElementById('pix').textContent = '✓ Pix copiado!';
+
+  setTimeout(() => {
+    document.getElementById('pix').innerHTML =
+      '<span class="icon">◇</span> Copiar chave Pix';
+  }, 2200);
 });
 </script>
+
 </body>
 </html>
